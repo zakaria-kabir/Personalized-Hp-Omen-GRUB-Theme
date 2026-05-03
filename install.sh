@@ -1,10 +1,10 @@
 #!/bin/bash
-# Modified version from Tela Theme [https://github.com/vinceliuice/grub2-themes]
+# Modified version from Cyberpunk Theme [https://github.com/anoopmsivadas/Cyberpunk-GRUB-Theme]
 # Grub2 Theme
 
 ROOT_UID=0
 THEME_DIR="/usr/share/grub/themes"
-THEME_NAME=Cyberpunk
+THEME_NAME=Personalized_Hp_Omen
 
 MAX_DELAY=20                                        # max delay for user to enter root password
 
@@ -101,3 +101,11 @@ else
     exit 1
   }
 fi
+
+# sleep and exit
+for i in {3..1}; do
+    echo "Exiting in $i"
+    sleep 1
+done
+echo "Exit"
+
